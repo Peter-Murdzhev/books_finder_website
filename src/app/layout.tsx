@@ -20,8 +20,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://books-hunter-web.vercel.app/"),
 
-  title: "Books hunter",
-  description: "Book library where you can find information about any book.",
+  title: {
+    default: "Books Hunter | Search Books online & Discover bestsellers",
+    template: "%s | Books Hunter"
+  },
+  description: "Search books online. Discover bestselling books, explore titles, find authors, and find your favourite read.",
 
   robots: {
     index: true,
