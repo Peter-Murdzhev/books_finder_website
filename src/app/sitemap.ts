@@ -103,7 +103,7 @@ const bookWorkIds = [
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const bookPages: MetadataRoute.Sitemap = bookWorkIds.map((id) => ({
-    url: `${SITE_URL}/works/${id}`,
+    url: `${SITE_URL}/books/%2Fworks%2F${id}`,
   }));
 
   return [
